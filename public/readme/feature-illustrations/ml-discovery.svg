@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260" role="img" aria-label="Modeling &amp; Similarity Lab">
+  <defs>
+    <style>
+      .scan-bar { animation: barPulse 4.2s ease-in-out infinite; }
+      .node-pulse-a { animation: nodeFade 3.2s ease-in-out infinite; }
+      .node-pulse-b { animation: nodeFade 3.2s ease-in-out 1.1s infinite; }
+      .node-pulse-c { animation: nodeFade 3.2s ease-in-out 2.2s infinite; }
+      @keyframes barPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+      @keyframes nodeFade { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) {
+        .scan-bar, .node-pulse-a, .node-pulse-b, .node-pulse-c { animation: none !important; }
+      }
+    </style>
+    <pattern id="fGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#007BA7" stroke-opacity="0.09" stroke-width="1" />
+    </pattern>
+    <clipPath id="fClip"><rect x="0" y="0" width="600" height="260" rx="14" /></clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect width="600" height="260" fill="#06080D" />
+    <rect width="600" height="260" fill="url(#fGrid)" />
+    <rect x="28" y="24" width="120" height="4" rx="2" fill="#FF2D75" class="scan-bar" />
+    <text x="28" y="48" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#FF2D75">ML &amp; NLP</text>
+    <text x="28" y="78" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Modeling &amp; Similarity Lab</text>
+    <text x="28" y="106" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">Combines classification, clustering, TF-IDF</text>
+    <text x="28" y="124" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">similarity, and time-series forecasting.</text>
+    
+    <rect x="28" y="148" width="544" height="24" rx="6" fill="#0E131B" stroke="rgba(255,255,255,0.06)" />
+    <circle cx="42" cy="160" r="3" fill="#FF2D75" class="node-pulse-a" />
+    <text x="54" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#CBD5E1">Classification &amp; Regression</text>
+    <text x="558" y="164" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#FF2D75">SCIKIT-LEARN</text>
+    <rect x="28" y="180" width="544" height="24" rx="6" fill="#0E131B" stroke="rgba(255,255,255,0.06)" />
+    <circle cx="42" cy="192" r="3" fill="#FF2D75" class="node-pulse-b" />
+    <text x="54" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#CBD5E1">Clustering &amp; Text Similarity</text>
+    <text x="558" y="196" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#FF2D75">UNSUPERVISED</text>
+    <rect x="28" y="212" width="544" height="24" rx="6" fill="#0E131B" stroke="rgba(255,255,255,0.06)" />
+    <circle cx="42" cy="224" r="3" fill="#FF2D75" class="node-pulse-c" />
+    <text x="54" y="228" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#CBD5E1">Plotly &amp; Seaborn Charts</text>
+    <text x="558" y="228" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#FF2D75">9 STREAMLIT PAGES</text>
+    <rect x="0.75" y="0.75" width="598.5" height="258.5" rx="13.25" fill="none" stroke="#FF2D75" stroke-opacity="0.32" stroke-width="1.5" />
+  </g>
+</svg>

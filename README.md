@@ -1,464 +1,241 @@
-# Hackathon Insights 📊
-
-🔗 **Live Dashboard:** [https://hackathon-insights.streamlit.app/](https://hackathon-insights.streamlit.app/)
-
-*From Hackathon Problem Statements to Data-Driven Insights 🚀*
-
-Hackathon Insights is a data analytics project designed to analyze hackathon problem statements, explore trends, understand domain distributions, and discover meaningful patterns through data cleaning, exploratory data analysis, statistical analysis, machine learning, and interactive visualizations.
-
----
-
-## 📑 Table of Contents
-
-1. [Project Overview](#-project-overview)
-2. [Project Objectives](#-project-objectives)
-3. [Project Workflow](#-project-workflow)
-4. [Mermaid Flowchart Test](#-mermaid-flowchart-test)
-5. [Data Cleaning Process](#-data-cleaning-process)
-6. [Exploratory Data Analysis](#-exploratory-data-analysis)
-7. [Statistical Analysis](#-statistical-analysis)
-8. [Machine Learning and Text Analytics](#-machine-learning-and-text-analytics)
-9. [System Architecture](#-system-architecture)
-10. [Technology Stack](#-technology-stack)
-11. [Getting Started](#-getting-started)
-12. [Project Structure](#-project-structure)
-13. [Testing and Verification](#-testing-and-verification)
-14. [Deployment](#️-deployment)
-15. [Limitations](#️-limitations)
-16. [Future Enhancements](#-future-enhancements)
-17. [Author](#-author)
-
----
-
-## 🚀 Project Overview
-
-Hackathon Insights transforms raw hackathon problem-statement data into meaningful analytical insights using Python and data analytics techniques.
-
-The project demonstrates the complete data analytics lifecycle, from collecting and preparing data to analyzing patterns and presenting results through an interactive dashboard.
-
-**Live Application:** [Open Hackathon Insights](https://hackathon-insights.streamlit.app/)
-
-## 🎯 Project Objectives
-
-- Analyze hackathon problem statements using data analytics.
-- Clean and preprocess raw datasets.
-- Explore distributions, patterns, and relationships in the data.
-- Apply statistical techniques to investigate selected hypotheses.
-- Explore machine learning and text analytics methods.
-- Present analytical results through interactive charts and dashboards.
-- Make the analysis accessible through a publicly deployed web application.
-
----
-
-## 🔄 Project Workflow
-
-The following flowchart illustrates the complete project process, from loading the dataset to presenting insights.
-
-```mermaid
-flowchart TD
-    A(["Start"]) --> B["Load Hackathon Dataset"]
-    B --> C["Inspect Dataset"]
-    C --> D["Data Cleaning and Preprocessing"]
-    D --> E["Handle Missing Values and Duplicates"]
-    E --> F["Transform and Prepare Features"]
-    F --> G["Exploratory Data Analysis"]
-    G --> H["Statistical Analysis"]
-    G --> I["Machine Learning and Text Analytics"]
-    H --> J["Generate Visualizations"]
-    I --> J
-    J --> K["Build Interactive Streamlit Dashboard"]
-    K --> L["Interpret Results and Discover Insights"]
-    L --> M(["End"])
-```
-
-### Workflow Explanation
-
-| Stage | Description |
-|---|---|
-| Data Loading | Load the available hackathon problem-statement dataset. |
-| Data Inspection | Examine rows, columns, data types, and data quality. |
-| Data Cleaning | Handle missing values, duplicates, and inconsistent values. |
-| Feature Preparation | Prepare relevant features for analysis. |
-| Exploratory Analysis | Explore patterns and distributions using charts. |
-| Statistical Analysis | Apply suitable statistical methods. |
-| Machine Learning | Explore predictive or unsupervised methods where implemented. |
-| Visualization | Present findings through charts and graphs. |
-| Dashboard | Provide an interactive interface for exploring results. |
-
----
-
-## 🧪 Mermaid Flowchart Test
-
-These two simple flowcharts can help verify that Mermaid diagrams render correctly on GitHub.
-
-### Test 1 — Basic Flowchart
-
-```mermaid
-flowchart TD
-    A([Start]) --> B["Load Dataset"]
-    B --> C["Clean Data"]
-    C --> D["Analyze Data"]
-    D --> E["Create Visualizations"]
-    E --> F["Display Dashboard"]
-    F --> G([End])
-```
-
-### Test 2 — Decision-Based Analytics Flowchart
-
-```mermaid
-flowchart TD
-    A(["Start"]) --> B["Load Hackathon Dataset"]
-    B --> C{"Data Valid?"}
-    C -->|No| D["Clean and Validate Data"]
-    D --> C
-    C -->|Yes| E["Exploratory Data Analysis"]
-    E --> F["Statistical Analysis"]
-    E --> G["Machine Learning"]
-    F --> H["Generate Charts"]
-    G --> H
-    H --> I["Streamlit Dashboard"]
-    I --> J(["Insights"])
-```
-
-**Expected result:** GitHub displays each flowchart as a visual diagram instead of showing the raw Mermaid code. Ensure each diagram is enclosed in a code block beginning with ` ```mermaid ` and ending with three backticks.
-
----
-
-## 🧹 Data Cleaning Process
-
-Data cleaning prepares raw data for analysis by identifying missing values, duplicate records, inconsistent categories, and unsuitable data types.
-
-```mermaid
-flowchart TD
-    A["Raw Dataset"] --> B["Inspect Rows and Columns"]
-    B --> C["Check Data Types"]
-    C --> D["Identify Missing Values"]
-    D --> E["Detect Duplicate Records"]
-    E --> F["Standardize Values"]
-    F --> G["Handle Missing Data"]
-    G --> H["Review Outliers"]
-    H --> I["Validate Cleaned Data"]
-    I --> J["Analysis-Ready Dataset"]
-```
-
-### Data Cleaning Activities
-
-- Inspect the dataset dimensions and schema.
-- Identify missing values in relevant columns.
-- Detect and remove duplicate records where appropriate.
-- Standardize text values and categorical labels.
-- Handle missing data using suitable methods.
-- Review numerical outliers.
-- Validate the cleaned dataset before analysis.
-
-*The exact cleaning operations depend on the implementation and the dataset.*
-
----
-
-## 📈 Exploratory Data Analysis (EDA)
-
-Exploratory Data Analysis helps uncover patterns and understand the characteristics of the dataset before drawing conclusions.
-
-### Types of Visualizations
-
-| Visualization | Purpose |
-|---|---|
-| Bar Chart | Compare problem-statement counts across categories. |
-| Pie Chart | Understand proportions across a limited number of categories. |
-| Histogram | Examine the distribution of numerical features. |
-| Line Chart | Explore trends when meaningful time-based data is available. |
-| Correlation Heatmap | Investigate relationships between numerical features. |
-| Scatter Plot | Explore relationships between two variables. |
-| Box Plot | Examine distributions and potential outliers. |
-
-### EDA Workflow
-
-```mermaid
-flowchart TD
-    A["Cleaned Dataset"] --> B["Univariate Analysis"]
-    A --> C["Bivariate Analysis"]
-    A --> D["Multivariate Analysis"]
-    B --> E["Frequency and Distribution Charts"]
-    C --> F["Relationships and Comparisons"]
-    D --> G["Correlation and Pattern Exploration"]
-    E --> H["Analytical Findings"]
-    F --> H
-    G --> H
-```
-
----
-
-## 📊 Statistical Analysis
-
-Statistical analysis helps investigate relationships and test hypotheses using appropriate methods.
-
-Potential methods include:
-
-- **Descriptive Statistics:** Summarize numerical and categorical variables.
-- **Correlation Analysis:** Investigate relationships between numerical variables.
-- **T-tests:** Compare two groups when assumptions are satisfied.
-- **ANOVA:** Compare group means when appropriate.
-- **Chi-square Tests:** Investigate associations between categorical variables.
-- **Regression Analysis:** Model numerical outcomes, if implemented.
-
-### Statistical Analysis Workflow
-
-```mermaid
-flowchart TD
-    A["Define Analytical Question"] --> B["Select Relevant Variables"]
-    B --> C["Choose Statistical Method"]
-    C --> D["Check Assumptions"]
-    D --> E["Run Statistical Analysis"]
-    E --> F["Interpret Results"]
-    F --> G["Document Findings and Limitations"]
-```
-
-Statistical significance does not establish causation. Conclusions should consider data quality, sample size, assumptions, and dataset composition.
-
----
-
-## 🤖 Machine Learning and Text Analytics
-
-Machine learning and text analytics can help explore similarities, patterns, and relationships in hackathon problem statements.
-
-Potential techniques include:
-
-- **Regression:** Estimate numerical outcomes from selected features.
-- **Classification:** Predict a categorical target when suitable labels are available.
-- **K-Means Clustering:** Explore groups of records based on selected features.
-- **Principal Component Analysis (PCA):** Reduce dimensionality for exploratory analysis.
-- **TF-IDF:** Represent text based on word importance.
-- **Text Similarity:** Compare problem statements based on their textual content.
-
-### Machine Learning Workflow
-
-```mermaid
-flowchart TD
-    A["Prepared Dataset"] --> B["Select Features"]
-    B --> C["Transform Features"]
-    C --> D["Choose Model or Technique"]
-    D --> E["Train or Fit Model"]
-    E --> F["Evaluate Results"]
-    F --> G["Visualize Outputs"]
-    G --> H["Interpret Findings"]
-```
-
-The techniques available in the deployed application depend on the methods implemented in the source code. Model performance should be reported only after running an appropriate evaluation.
-
----
-
-## 🏗️ System Architecture
-
-The following diagram illustrates the high-level architecture of the analytics application.
-
-```mermaid
-flowchart TB
-    A["User"] --> B["Streamlit Dashboard"]
-    B --> C["Data Loading Layer"]
-    C --> D["Raw Dataset"]
-    C --> E["Data Processing and Cleaning"]
-    E --> F["Analytics Modules"]
-    F --> G["Statistical Analysis"]
-    F --> H["Machine Learning and Text Analysis"]
-    G --> I["Visualization Layer"]
-    H --> I
-    I --> B
-    B --> J["Interactive Results and Insights"]
-```
-
-### Architecture Components
-
-| Component | Responsibility |
-|---|---|
-| Streamlit Interface | Displays the dashboard and interactive controls. |
-| Data Layer | Loads the available datasets. |
-| Cleaning Layer | Prepares and validates data. |
-| Analytics Layer | Performs supported statistical and machine learning operations. |
-| Visualization Layer | Generates charts and graphical outputs. |
-| Results Interface | Presents findings to the user. |
-
----
-
-## 🛠️ Technology Stack
-
-| Technology | Purpose |
-|---|---|
-| Python | Core programming language |
-| Streamlit | Interactive dashboard |
-| Pandas | Data manipulation and cleaning |
-| NumPy | Numerical computations |
-| Plotly | Interactive visualizations, if used |
-| SciPy / Statsmodels | Statistical analysis, if used |
-| Scikit-learn | Machine learning, if used |
-| Git and GitHub | Version control and source code hosting |
-| Streamlit Community Cloud | Public application deployment |
-
----
-
-## 🏁 Getting Started
-
-### Prerequisites
-
-- Python installed.
-- Git installed.
-- VS Code or another code editor.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR-USERNAME/hackathon-insights.git
-cd hackathon-insights
-```
-
-Replace `YOUR-USERNAME` with your actual GitHub username.
-
-### 2. Create a Virtual Environment
-
-```powershell
-python -m venv .venv
-```
-
-### 3. Activate the Environment
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-### 4. Install Dependencies
-
-```bash
-python -m pip install --upgrade pip
-pip install -r requirements.txt
-```
-
-### 5. Run the Application
-
-```bash
-python -m streamlit run app.py
-```
-
-Open the local URL shown in the terminal, usually:
-
-`http://localhost:8501`
-
----
-
-## 📂 Project Structure
-
-```text
-hackathon-insights/
-│
-├── app.py
-├── pages/
-│   └── Additional dashboard pages
-│
-├── src/
-│   └── Analytics and data-processing modules
-│
-├── data/
-│   └── Project datasets
-│
-├── scripts/
-│   └── Data preparation and utility scripts
-│
-├── tests/
-│   └── Automated tests
-│
-├── .streamlit/
-│   └── Streamlit configuration
-│
-├── requirements.txt
-├── .gitignore
-└── README.md
-```
-
-*This is a high-level representation. Actual filenames and subfolders may differ.*
-
----
-
-## 🧪 Testing and Verification
-
-Run the automated tests from the project root:
-
-```bash
-python -m pytest
-```
-
-Launch the application locally:
-
-```bash
-python -m streamlit run app.py
-```
-
-### Verification Checklist
-
-- [ ] Application starts successfully.
-- [ ] Dataset loads correctly.
-- [ ] Data cleaning executes without errors.
-- [ ] Dashboard pages load.
-- [ ] Charts render correctly.
-- [ ] Statistical methods return valid results for appropriate inputs.
-- [ ] Machine learning methods, if implemented, can be evaluated.
-- [ ] Public deployment is accessible.
-
----
-
-## ☁️ Deployment
-
-The application is deployed through Streamlit Community Cloud.
-
-🔗 **Public Dashboard:** [https://hackathon-insights.streamlit.app/](https://hackathon-insights.streamlit.app/)
-
-### Updating the Project
-
-After modifying the source code or README, run:
-
-```bash
-git add .
-git commit -m "Update Hackathon Insights"
-git push origin main
-```
-
-When the deployment is connected to the same GitHub repository and branch, new commits normally trigger redeployment.
-
----
-
-## ⚠️ Limitations
-
-- The analysis is limited by the coverage and quality of the available dataset.
-- Synthetic records, if included, must be distinguished from real-world observations.
-- Missing-value treatment and outlier handling can affect analytical results.
-- Correlation does not imply causation.
-- Statistical methods require suitable assumptions.
-- Machine learning results depend on feature selection and evaluation methodology.
-- Textual similarity does not necessarily mean that two problem statements are equivalent.
-
----
-
-## 🗺️ Future Enhancements
-
-- Expand the dataset with additional verified public records.
-- Add data provenance and source references.
-- Improve interactive filters and chart customization.
-- Add export options for charts and analytical reports.
-- Include documented model evaluation metrics.
-- Add more automated tests for data cleaning and analytics.
-- Improve reproducibility of experiments and reports.
-
----
-
-## 👩‍💻 Author
-
-**Bhavya Sri**
-
-- **GitHub:** [pothireddybhavyasri](https://github.com/pothireddybhavyasri)
-- **LinkedIn:** [Bhavya Sri](https://www.linkedin.com/in/pothireddy-bhavya-sri-031193328/)
-- **Live Project:** [Hackathon Insights](https://hackathon-insights.streamlit.app/)
-
----
-
 <p align="center">
-  <strong>Hackathon Insights</strong><br>
-  Turning problem-statement data into meaningful analytical insights 📊
+  <img src="./public/readme/animated-hero.svg" alt="Hackathon Insights — Problem Statement Analytics and Machine Learning Platform. Clean datasets. Model trends. Surface insights." width="100%">
 </p>
 
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.x-007BA7?style=flat-square&labelColor=050505&logo=python&logoColor=F8FAFC">
+  <a href="https://hackathon-insights.streamlit.app/"><img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-Multi-Page-FF2D75?style=flat-square&labelColor=050505&logo=streamlit&logoColor=F8FAFC"></a>
+  <img alt="scikit-learn" src="https://img.shields.io/badge/ML-scikit--learn-00A6D6?style=flat-square&labelColor=050505&logo=scikitlearn&logoColor=F8FAFC">
+  <img alt="SQLite" src="https://img.shields.io/badge/Database-SQLite-8B5CF6?style=flat-square&labelColor=050505&logo=sqlite&logoColor=F8FAFC">
+</p>
+
+<h3 align="center">A Python, Streamlit, and scikit-learn analytics platform transforming raw hackathon problem statements into interactive insights.</h3>
+
+<p align="center">
+  <a href="https://hackathon-insights.streamlit.app/"><b>https://hackathon-insights.streamlit.app/</b></a>
+</p>
+
+<p align="center">
+  <a href="#-the-problem">The problem</a> ·
+  <a href="#-the-solution">The solution</a> ·
+  <a href="#-how-it-works">How it works</a> ·
+  <a href="#-data-analytics-ml-pipeline">Data Analytics & ML Pipeline</a> ·
+  <a href="#-workflow">Workflow</a> ·
+  <a href="#-architecture">Architecture</a> ·
+  <a href="#-local-setup--usage">Setup</a> ·
+  <a href="https://hackathon-insights.streamlit.app/">Live App</a>
+</p>
+
+---
+
+## ◆ The problem
+
+Hackathon problem statements span dozens of domains, technology stacks, and themes, but raw spreadsheets make it hard to spot recurring patterns, domain shifts, or related challenges.
+
+The challenge is not storing problem statements. It is systematically answering:
+
+**Which technologies dominate? How do themes cluster? What trends forecast future tracks?**
+
+---
+
+## ◆ The solution
+
+Hackathon Insights connects automated data cleaning, SQLite persistence, statistical testing, and machine learning inside a 9-page Streamlit dashboard:
+
+- Automated data loading, validation, deduplication, and cleaning (`data_loader.py`, `data_cleaning.py`, `data_validation.py`)
+- SQLite analytical storage (`data/hackathon_insights.db`) alongside raw and cleaned CSV datasets
+- Exploratory Data Analysis & technology frequency extraction (`eda.py`, `visualizations.py`)
+- Statistical hypothesis testing (`statistics_analysis.py` via SciPy & statsmodels)
+- Supervised classification & regression models (`classification_models.py`, `regression_models.py`)
+- Unsupervised clustering (`clustering.py`), TF-IDF text similarity (`text_similarity.py`), and time-series forecasting (`time_series_analysis.py`)
+
+```text
+Raw Dataset (hackathon_problem_statements.csv)
+       ↓
+Data Validation & Cleaning
+       ↓
+SQLite Store (hackathon_insights.db)
+       ↓
+EDA & Statistical Analysis
+       ↓
+Classification, Regression & Clustering
+       ↓
+Text Similarity & Forecasting
+       ↓
+9-Page Streamlit Dashboard
+```
+
+Every analytical module under `src/` feeds directly into interactive Plotly, Matplotlib, and Seaborn visualizations across 9 dedicated pages.
+
+---
+
+## ◆ How it works
+
+<p align="center">
+  <b>Ingest → Validate → Clean → Explore → Test → Model → Visualize</b>
+</p>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Data Quality & Cleaning**
+
+Detects missing values, duplicates, and schema anomalies while saving cleaned records and an audit trail.
+
+</td>
+<td width="33%" valign="top">
+
+**Exploratory Analysis**
+
+Extracts domain distributions and technology keyword frequencies across problem statements.
+
+</td>
+<td width="33%" valign="top">
+
+**Statistical Testing**
+
+Applies hypothesis tests and distributional statistics using SciPy and statsmodels.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**Machine Learning Lab**
+
+Trains and compares classification, regression, and clustering models with scikit-learn.
+
+</td>
+<td valign="top">
+
+**Text Similarity Search**
+
+Matches related hackathon problem statements using NLP vectorization and similarity scoring.
+
+</td>
+<td valign="top">
+
+**Trends & Forecasting**
+
+Analyzes temporal patterns and forecasts emerging domains inside `Trends_and_Forecasting`.
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◆ Data Analytics & ML Pipeline
+
+The modular `src/` analytics package separates ingestion, modeling, and rendering cleanly across 12 specialized Python modules:
+
+- `src/data_cleaning.py` & `src/data_validation.py` enforce schema quality before modeling.
+- `src/classification_models.py`, `src/regression_models.py`, and `src/clustering.py` power interactive ML experiments.
+- `src/text_similarity.py` & `src/time_series_analysis.py` deliver discovery and forecasting.
+- `scripts/run_tests.py` + `pytest` validate pipeline behavior alongside academic docs in `docs/`.
+
+```text
+app.py (Executive Overview)
+  ├── src/data_loader.py -> src/data_cleaning.py -> src/database.py (SQLite)
+  ├── src/eda.py + src/statistics_analysis.py
+  ├── src/classification_models.py + src/regression_models.py + src/clustering.py
+  └── src/text_similarity.py + src/time_series_analysis.py -> src/visualizations.py
+```
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="./public/readme/feature-illustrations/analytics-pipeline.svg" alt="Cleaning & SQLite Pipeline" width="100%"></td>
+<td width="50%" valign="top"><img src="./public/readme/feature-illustrations/ml-discovery.svg" alt="Modeling & Similarity Lab" width="100%"></td>
+</tr>
+</table>
+
+---
+
+## ◆ Workflow
+
+<p align="center">
+  <img src="./public/readme/workflow.svg" alt="Hackathon Insights Workflow" width="100%">
+</p>
+
+Auto-initialized SQLite storage and cached cleaned datasets ensure every page in the Streamlit app stays consistent and responsive.
+
+---
+
+## ◆ Why Hackathon Insights
+
+Static notebooks bury analytical findings inside code cells that non-technical stakeholders cannot explore.
+
+Hackathon Insights packages the entire analytics lifecycle—from raw data cleaning to ML experimentation and SQL methodology—into a live interactive web app.
+
+**One dataset. Twelve analytical modules. Nine interactive dashboards.**
+
+---
+
+## ◆ Product
+
+### Executive Overview & Explorer (`app.py`, `pages/0..3`)
+
+Covers the Analytics Lab, interactive Data Explorer, Data Quality & Cleaning audit, and Exploratory Analysis.
+
+### ML, Similarity & Forecasting (`pages/4..6`)
+
+Interactive Machine Learning Lab, Text Similarity Discovery, and Trends & Forecasting.
+
+### Academic & SQL Transparency (`pages/7..8`, `docs/`)
+
+Maps CS513PE syllabus concepts, SQL queries, data dictionary, and project report.
+
+---
+
+## ◆ Technology
+
+| Layer | Technology |
+| --- | --- |
+| Web App | Streamlit (`>=1.35.0`), Multi-Page Navigation |
+| Data & Numerics | Pandas (`>=2.2.0`), NumPy (`>=1.26.0`), SQLite |
+| Statistics & Time Series | SciPy (`>=1.12.0`), Statsmodels (`>=0.14.0`) |
+| Machine Learning & NLP | scikit-learn (`>=1.4.0`) |
+| Visualization | Plotly (`>=5.20.0`), Matplotlib, Seaborn |
+| Testing & Docs | Pytest (`>=8.0.0`), `scripts/run_tests.py`, `docs/` |
+
+---
+
+## ◆ Architecture
+
+<p align="center">
+  <img src="./public/readme/architecture.svg" alt="Hackathon Insights System Architecture" width="100%">
+</p>
+
+- `app.py` automatically initializes `data/hackathon_insights.db` on startup if not yet present.
+- Deployed publicly on Streamlit Community Cloud at `https://hackathon-insights.streamlit.app/`.
+
+---
+
+## ◆ Local Setup & Usage
+
+```bash
+git clone https://github.com/pothireddybhavyasri/Hackathon-problem-statement-analyser.git
+cd Hackathon-problem-statement-analyser
+pip install -r requirements.txt
+pytest
+streamlit run app.py
+```
+
+---
+
+## ◆ Live product
+
+[**https://hackathon-insights.streamlit.app/**](https://hackathon-insights.streamlit.app/)
+
+## ◆ Source
+
+[**https://github.com/pothireddybhavyasri/Hackathon-problem-statement-analyser**](https://github.com/pothireddybhavyasri/Hackathon-problem-statement-analyser)
+
+---
+
+## ◆ Built with purpose
+
+> **Raw problem statements become actionable intelligence only when cleaning, statistical rigor, and interactive exploration work together.**
+
+**One pipeline. Twelve modules. Nine analytical views.**
